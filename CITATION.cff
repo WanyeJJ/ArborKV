@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ArborKV paper."
+title: "ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Yeqiu
+  - family-names: Liu
+    given-names: Ziyan
+  - family-names: Huang
+    given-names: Zhenxin
+  - family-names: Gui
+    given-names: Runquan
+  - family-names: Wang
+    given-names: Hong
+  - family-names: Liu
+    given-names: Lei
+    email: liulei13@ustc.edu.cn
+    corresponding: true
+license: MIT
+repository-code: "https://github.com/WanyeJJ/ArborKV"
+preferred-citation:
+  type: conference-paper
+  title: "ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning"
+  authors:
+    - family-names: Chen
+      given-names: Yeqiu
+    - family-names: Liu
+      given-names: Ziyan
+    - family-names: Huang
+      given-names: Zhenxin
+    - family-names: Gui
+      given-names: Runquan
+    - family-names: Wang
+      given-names: Hong
+    - family-names: Liu
+      given-names: Lei
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning"
+  year: 2026
